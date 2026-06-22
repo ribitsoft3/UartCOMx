@@ -6,3 +6,4 @@ dist/
 *.7z
 .kilo/
 uart_config.json
+gh.zip
