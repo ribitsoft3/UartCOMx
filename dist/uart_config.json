@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "port_settings": {
+    "COM1": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM10": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM11": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM12": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "E",
+      "stopbits": 1
+    },
+    "COM13": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM14": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM15": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM16": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "O",
+      "stopbits": 1
+    },
+    "COM17": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM3": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1,
+      "alias": "EasyLogger"
+    },
+    "COM7": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    },
+    "COM8": {
+      "baudrate": 115200,
+      "bytesize": 8,
+      "parity": "N",
+      "stopbits": 1
+    }
+  },
+  "windows": [
+    {
+      "title": "EC801E",
+      "bound_ports": [
+        "COM10",
+        "COM11"
+      ]
+    },
+    {
+      "title": "EasyLogger",
+      "bound_ports": [
+        "COM3"
+      ]
+    }
+  ]
+}
